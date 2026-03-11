@@ -1,16 +1,99 @@
-# React + Vite
+# Lemonade Stand React App 🍋
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
 
-Currently, two official plugins are available:
+This project is a React application built as part of a web development assignment.
+The application simulates a small lemonade stand where users can manage profit and purchase lemon drinks.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The project is divided into three parts:
 
-## React Compiler
+* **Part 1:** State management using React `useState`
+* **Part 2:** Global state management using **Redux Toolkit**
+* **Part 3:** Routing with **React Router** and API integration
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Sell lemonade and increase profit
+* Buy lemons and decrease profit
+* Global state management using Redux
+* Navigation using React Router
+* Fetch drinks from an external API
+* Add drinks to cart
+* Increase or decrease quantity in cart
+* Remove items from cart
+* Checkout summary showing total items and total price
+
+---
+
+## Technologies Used
+
+* React
+* Redux Toolkit
+* React Router
+* JavaScript (ES6)
+* CSS
+* Vite
+
+---
+
+## API Used
+
+Drink data is fetched from:
+
+https://www.thecocktaildb.com/api/json/v1/1/search.php?s=lemon
+
+---
+
+## Installation
+
+Clone the repository:
+
+```
+git clone https://github.com/YOUR_USERNAME/lemonade-stand.git
+```
+
+Navigate to the project folder:
+
+```
+cd lemonade-stand
+```
+
+Install dependencies:
+
+```
+npm install
+```
+
+Run the development server:
+
+```
+npm run dev
+```
+
+---
+
+## Project Structure
+
+```
+src
+ ├ components
+ │   └ Navbar.jsx
+ ├ pages
+ │   ├ Home.jsx
+ │   ├ Shop.jsx
+ │   └ Cart.jsx
+ ├ redux
+ │   ├ cartSlice.js
+ │   ├ profitSlice.js
+ │   └ store.js
+ ├ App.jsx
+ └ main.jsx
+```
+
+---
+
+## Author
+
+Created as part of a web development assignment.
